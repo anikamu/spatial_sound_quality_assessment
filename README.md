@@ -130,6 +130,22 @@ Customize labels and descriptions:
         repaint();
     }
 
+## Mobile version of sapetool user interface
+
+A mobile version of user interface is available as app-debug_sapetool.apk. To add it on your device apply following steps:
+
+1. In your Andorid device: 
+
+Enable debugging settings - usually done by tapping 'version' multiple times > additional settings > USB debugging.
+
+2. Connect your Android device via USB.
+
+3. In command line:
+cd [folder containing the 'debug' application]
+adb install app-debug_sapetool.apk
+
+4. Change 'Device IP' to IP address of your Android device both in REAPER OSC settings and in sapetool app. In the latter case, double-click the address field in the bottom-left part of the user interface.
+
 ## References
 [1] Lindau A; Erbes V; Lepa S; Maempel H-J; Brinkmann F; Weinzierl S (2014): "A Spatial Audio Quality Inventory for Virtual Acoustic Environments (SAQI)", in: Acta Acustica united with Acustica, 100(5): 984-994
 
